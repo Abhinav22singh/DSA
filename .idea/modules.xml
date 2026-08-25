@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/dsa/array/array.iml" filepath="$PROJECT_DIR$/dsa/array/array.iml" />
       <module fileurl="file://$PROJECT_DIR$/dsa/dsa.iml" filepath="$PROJECT_DIR$/dsa/dsa.iml" />
       <module fileurl="file://$PROJECT_DIR$/dsa/method/method.iml" filepath="$PROJECT_DIR$/dsa/method/method.iml" />
       <module fileurl="file://$PROJECT_DIR$/springboot.iml" filepath="$PROJECT_DIR$/springboot.iml" />
